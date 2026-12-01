@@ -1,0 +1,25 @@
+{
+  "display": {
+    "icon": {
+      "item": "tidebound:reinforced_fishing_rod"
+    },
+    "title": {
+      "translate": "advancements.tidebound.master.better_rod.title"
+    },
+    "description": {
+      "translate": "advancements.tidebound.master.better_rod.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "parent": "tidebound:angler/bait_catch",
+  "criteria": {
+    "advanced_rod_catch": {
+      "trigger": "tidebound:fish_caught",
+      "conditions": {
+        "min_rod": "advanced"
+      }
+    }
+  }
+}

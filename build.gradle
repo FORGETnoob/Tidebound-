@@ -1,0 +1,20 @@
+plugins { id 'java'; id 'net.minecraftforge.gradle' version '[6.0,6.2)' }
+version = '1.0.0-r70'
+group = 'cn.blockforge.generated.tidebound'
+base { archivesName = 'Tidebound' }
+java.toolchain.languageVersion = JavaLanguageVersion.of(17)
+minecraft { mappings channel: 'official', version: '1.20.1' }
+dependencies { minecraft 'net.minecraftforge:forge:1.20.1-47.2.0' }
+tasks.withType(JavaCompile).configureEach { options.encoding = 'UTF-8' }
+processResources {
+    def props = [mod_id: 'tidebound', mod_name: 'Tidebound 潮汐纪行', mod_version: project.version,
+                 minecraft_version: '1.20.1', forge_version: '47.2.0']
+    inputs.properties props
+    filteringCharset = 'UTF-8'
+    filesMatching('META-INF/mods.toml') { expand props }
+}
+jar {
+    manifest.attributes('Implementation-Title': 'Tidebound', 'Implementation-Version': project.version,
+            'Implementation-Vendor': 'Alaric')
+    finalizedBy('reobfJar')
+}

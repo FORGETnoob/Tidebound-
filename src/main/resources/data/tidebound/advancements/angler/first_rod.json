@@ -1,0 +1,37 @@
+{
+  "display": {
+    "icon": {
+      "item": "tidebound:wooden_fishing_rod"
+    },
+    "title": {
+      "translate": "advancements.tidebound.angler.first_rod.title"
+    },
+    "description": {
+      "translate": "advancements.tidebound.angler.first_rod.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "parent": "tidebound:root",
+  "criteria": {
+    "got_rod": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "minecraft:fishing_rod",
+              "tidebound:wooden_fishing_rod",
+              "tidebound:iron_fishing_rod",
+              "tidebound:reinforced_fishing_rod",
+              "tidebound:advanced_fishing_rod",
+              "tidebound:master_fishing_rod",
+              "tidebound:legendary_fishing_rod"
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

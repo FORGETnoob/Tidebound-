@@ -1,0 +1,25 @@
+{
+  "display": {
+    "icon": {
+      "item": "tidebound:bait"
+    },
+    "title": {
+      "translate": "advancements.tidebound.angler.bait_catch.title"
+    },
+    "description": {
+      "translate": "advancements.tidebound.angler.bait_catch.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "parent": "tidebound:angler/first_catch",
+  "criteria": {
+    "caught_with_bait": {
+      "trigger": "tidebound:fish_caught",
+      "conditions": {
+        "bait": true
+      }
+    }
+  }
+}

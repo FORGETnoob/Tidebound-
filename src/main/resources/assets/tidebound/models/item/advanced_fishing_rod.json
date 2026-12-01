@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/handheld",
+  "textures": {
+    "layer0": "tidebound:item/advanced_fishing_rod"
+  }
+}

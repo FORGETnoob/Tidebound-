@@ -1,0 +1,25 @@
+{
+  "display": {
+    "icon": {
+      "item": "tidebound:master_fishing_rod"
+    },
+    "title": {
+      "translate": "advancements.tidebound.master.true_angler.title"
+    },
+    "description": {
+      "translate": "advancements.tidebound.master.true_angler.description"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "parent": "tidebound:master/better_rod",
+  "criteria": {
+    "master_rod_catch": {
+      "trigger": "tidebound:fish_caught",
+      "conditions": {
+        "min_rod": "master"
+      }
+    }
+  }
+}

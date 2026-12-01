@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    { "item": "minecraft:bucket" },
+    { "item": "minecraft:glass" },
+    { "item": "minecraft:glass" },
+    { "item": "tidebound:seaweed" }
+  ],
+  "result": {
+    "item": "tidebound:live_fish_bucket"
+  }
+}

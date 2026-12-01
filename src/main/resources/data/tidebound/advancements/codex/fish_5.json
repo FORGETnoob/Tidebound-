@@ -1,0 +1,25 @@
+{
+  "display": {
+    "icon": {
+      "item": "tidebound:herring"
+    },
+    "title": {
+      "translate": "advancements.tidebound.codex.fish_5.title"
+    },
+    "description": {
+      "translate": "advancements.tidebound.codex.fish_5.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "parent": "tidebound:angler/first_catch",
+  "criteria": {
+    "five": {
+      "trigger": "tidebound:species_count",
+      "conditions": {
+        "min": 5
+      }
+    }
+  }
+}

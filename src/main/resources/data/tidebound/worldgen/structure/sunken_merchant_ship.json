@@ -1,0 +1,7 @@
+{
+  "type": "tidebound:underwater_ruin",
+  "kind": "sunken_merchant_ship",
+  "biomes": "#tidebound:has_structure/sunken_merchant_ship",
+  "step": "surface_structures",
+  "spawn_overrides": {}
+}

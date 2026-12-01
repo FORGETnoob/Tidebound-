@@ -1,0 +1,15 @@
+{
+  "placement": {
+    "type": "minecraft:random_spread",
+    "spacing": 42,
+    "separation": 16,
+    "salt": 552303,
+    "spread_type": "linear"
+  },
+  "structures": [
+    {
+      "structure": "tidebound:ancient_sunken_shrine",
+      "weight": 1
+    }
+  ]
+}

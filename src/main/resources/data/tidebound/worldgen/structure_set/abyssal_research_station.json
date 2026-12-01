@@ -1,0 +1,15 @@
+{
+  "placement": {
+    "type": "minecraft:random_spread",
+    "spacing": 28,
+    "separation": 10,
+    "salt": 552302,
+    "spread_type": "linear"
+  },
+  "structures": [
+    {
+      "structure": "tidebound:abyssal_research_station",
+      "weight": 1
+    }
+  ]
+}

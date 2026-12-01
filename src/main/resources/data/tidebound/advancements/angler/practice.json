@@ -1,0 +1,25 @@
+{
+  "display": {
+    "icon": {
+      "item": "tidebound:iron_fishing_rod"
+    },
+    "title": {
+      "translate": "advancements.tidebound.angler.practice.title"
+    },
+    "description": {
+      "translate": "advancements.tidebound.angler.practice.description"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "parent": "tidebound:angler/first_catch",
+  "criteria": {
+    "caught_25": {
+      "trigger": "tidebound:fish_caught",
+      "conditions": {
+        "min_total": 25
+      }
+    }
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "display": {
+    "icon": {
+      "item": "tidebound:sardine"
+    },
+    "title": {
+      "translate": "advancements.tidebound.angler.first_catch.title"
+    },
+    "description": {
+      "translate": "advancements.tidebound.angler.first_catch.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "parent": "tidebound:angler/first_rod",
+  "criteria": {
+    "caught_fish": {
+      "trigger": "tidebound:fish_caught",
+      "conditions": {}
+    }
+  }
+}

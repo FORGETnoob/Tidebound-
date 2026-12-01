@@ -1,0 +1,43 @@
+{
+  "display": {
+    "icon": {
+      "item": "tidebound:river_bass"
+    },
+    "title": {
+      "translate": "advancements.tidebound.depths.four_waters.title"
+    },
+    "description": {
+      "translate": "advancements.tidebound.depths.four_waters.description"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "parent": "tidebound:root",
+  "criteria": {
+    "river": {
+      "trigger": "tidebound:fish_caught",
+      "conditions": {
+        "ecology": "freshwater"
+      }
+    },
+    "coast": {
+      "trigger": "tidebound:fish_caught",
+      "conditions": {
+        "ecology": "coast"
+      }
+    },
+    "reef": {
+      "trigger": "tidebound:fish_caught",
+      "conditions": {
+        "ecology": "reef"
+      }
+    },
+    "ocean": {
+      "trigger": "tidebound:fish_caught",
+      "conditions": {
+        "ecology": "ocean"
+      }
+    }
+  }
+}

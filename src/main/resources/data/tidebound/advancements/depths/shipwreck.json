@@ -1,0 +1,25 @@
+{
+  "display": {
+    "icon": {
+      "item": "tidebound:shipwreck_log"
+    },
+    "title": {
+      "translate": "advancements.tidebound.depths.shipwreck.title"
+    },
+    "description": {
+      "translate": "advancements.tidebound.depths.shipwreck.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "parent": "tidebound:depths/into_the_blue",
+  "criteria": {
+    "merchant": {
+      "trigger": "tidebound:ruin_found",
+      "conditions": {
+        "kind": "sunken_merchant_ship"
+      }
+    }
+  }
+}

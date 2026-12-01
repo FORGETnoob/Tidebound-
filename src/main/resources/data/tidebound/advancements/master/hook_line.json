@@ -1,0 +1,25 @@
+{
+  "display": {
+    "icon": {
+      "item": "tidebound:standard_lure"
+    },
+    "title": {
+      "translate": "advancements.tidebound.master.hook_line.title"
+    },
+    "description": {
+      "translate": "advancements.tidebound.master.hook_line.description"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "parent": "tidebound:master/good_haul",
+  "criteria": {
+    "fights_10": {
+      "trigger": "tidebound:fights_won",
+      "conditions": {
+        "min": 10
+      }
+    }
+  }
+}

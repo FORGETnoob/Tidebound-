@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "tidebound:seaweed"
+    },
+    {
+      "item": "tidebound:seaweed"
+    },
+    {
+      "item": "tidebound:torn_net"
+    }
+  ],
+  "result": {
+    "item": "tidebound:bait",
+    "count": 4
+  }
+}

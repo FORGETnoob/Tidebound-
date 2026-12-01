@@ -1,0 +1,25 @@
+{
+  "display": {
+    "icon": {
+      "item": "tidebound:goblin_shark"
+    },
+    "title": {
+      "translate": "advancements.tidebound.codex.fish_45.title"
+    },
+    "description": {
+      "translate": "advancements.tidebound.codex.fish_45.description"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "parent": "tidebound:codex/fish_30",
+  "criteria": {
+    "forty_five": {
+      "trigger": "tidebound:species_count",
+      "conditions": {
+        "min": 45
+      }
+    }
+  }
+}

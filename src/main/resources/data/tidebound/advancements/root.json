@@ -1,0 +1,22 @@
+{
+  "display": {
+    "icon": {
+      "item": "tidebound:tidebound_guide"
+    },
+    "title": {
+      "translate": "advancements.tidebound.root.title"
+    },
+    "description": {
+      "translate": "advancements.tidebound.root.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "background": "tidebound:textures/gui/advancements/backgrounds/tidebound.png"
+  },
+  "criteria": {
+    "joined": {
+      "trigger": "minecraft:tick"
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "display": {
+    "icon": {
+      "item": "tidebound:diving_helmet"
+    },
+    "title": {
+      "translate": "advancements.tidebound.depths.into_the_blue.title"
+    },
+    "description": {
+      "translate": "advancements.tidebound.depths.into_the_blue.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "parent": "tidebound:root",
+  "criteria": {
+    "deep_dive": {
+      "trigger": "tidebound:deep_water"
+    }
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "replace": false,
+  "values": [
+    "tidebound:sunken_merchant_ship",
+    "tidebound:abyssal_research_station",
+    "tidebound:ancient_sunken_shrine"
+  ]
+}

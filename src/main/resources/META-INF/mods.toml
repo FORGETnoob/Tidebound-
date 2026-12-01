@@ -1,0 +1,21 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="All Rights Reserved"
+[[mods]]
+modId="${mod_id}"
+version="${mod_version}"
+displayName="${mod_name}"
+authors="Alaric"
+description='''潮汐纪行是一套独立成篇的钓鱼玩法：55 种鱼各有自己的模型、贴图和习性，分布在淡水、近岸、礁石、外洋、深海五种水域，还有夜行鱼和黄金/巨型/白化/荧光稀有变种。咬钩后要提竿，再靠收线和松线控制张力把鱼拖上来，张力拉满线会断。六档鱼竿靠合成升级，配上鱼饵和拟饵能招来不同的鱼；图鉴记录你钓到的每一条。钓上来的鱼会从水面飞回你身边，背包满了就落在脚边。还有鱼叉、鱼叉枪、氧气瓶、声呐和一条能开出去的钓鱼艇。'''
+[[dependencies.${mod_id}]]
+modId="forge"
+mandatory=true
+versionRange="[47,)"
+ordering="NONE"
+side="BOTH"
+[[dependencies.${mod_id}]]
+modId="minecraft"
+mandatory=true
+versionRange="[${minecraft_version}]"
+ordering="NONE"
+side="BOTH"

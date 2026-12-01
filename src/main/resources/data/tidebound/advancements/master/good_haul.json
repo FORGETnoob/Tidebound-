@@ -1,0 +1,25 @@
+{
+  "display": {
+    "icon": {
+      "item": "tidebound:mackerel"
+    },
+    "title": {
+      "translate": "advancements.tidebound.master.good_haul.title"
+    },
+    "description": {
+      "translate": "advancements.tidebound.master.good_haul.description"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "parent": "tidebound:angler/practice",
+  "criteria": {
+    "caught_100": {
+      "trigger": "tidebound:fish_caught",
+      "conditions": {
+        "min_total": 100
+      }
+    }
+  }
+}

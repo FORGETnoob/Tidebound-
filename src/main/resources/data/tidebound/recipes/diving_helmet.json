@@ -1,0 +1,6 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": ["ILI", "G G", " I "],
+  "key": {"I": {"item": "minecraft:iron_ingot"}, "L": {"item": "minecraft:leather"}, "G": {"item": "minecraft:glass_pane"}},
+  "result": {"item": "tidebound:diving_helmet"}
+}

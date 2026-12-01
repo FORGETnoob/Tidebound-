@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:smoking",
+  "ingredient": {
+    "tag": "tidebound:fishes"
+  },
+  "result": "tidebound:smoked_fish",
+  "experience": 0.35,
+  "cookingtime": 100
+}

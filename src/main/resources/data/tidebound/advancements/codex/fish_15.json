@@ -1,0 +1,25 @@
+{
+  "display": {
+    "icon": {
+      "item": "tidebound:clownfish"
+    },
+    "title": {
+      "translate": "advancements.tidebound.codex.fish_15.title"
+    },
+    "description": {
+      "translate": "advancements.tidebound.codex.fish_15.description"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "parent": "tidebound:codex/fish_5",
+  "criteria": {
+    "fifteen": {
+      "trigger": "tidebound:species_count",
+      "conditions": {
+        "min": 15
+      }
+    }
+  }
+}

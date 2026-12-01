@@ -1,0 +1,5 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {"layer0": "tidebound:item/oxygen_tank"},
+  "display": {"thirdperson_righthand": {"rotation": [0, 90, -35], "translation": [0, 1, 2], "scale": [0.75, 0.75, 0.75]}}
+}

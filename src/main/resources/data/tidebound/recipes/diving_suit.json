@@ -1,0 +1,6 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": ["L L", "IRI", "L L"],
+  "key": {"I": {"item": "minecraft:iron_ingot"}, "L": {"item": "minecraft:leather_chestplate"}, "R": {"item": "minecraft:leather"}},
+  "result": {"item": "tidebound:diving_suit"}
+}

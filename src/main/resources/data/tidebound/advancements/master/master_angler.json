@@ -1,0 +1,25 @@
+{
+  "display": {
+    "icon": {
+      "item": "tidebound:legendary_fishing_rod"
+    },
+    "title": {
+      "translate": "advancements.tidebound.master.master_angler.title"
+    },
+    "description": {
+      "translate": "advancements.tidebound.master.master_angler.description"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "parent": "tidebound:master/hook_line",
+  "criteria": {
+    "caught_500": {
+      "trigger": "tidebound:fish_caught",
+      "conditions": {
+        "min_total": 500
+      }
+    }
+  }
+}

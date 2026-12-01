@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "tidebound:block/market_stall"
+    }
+  }
+}

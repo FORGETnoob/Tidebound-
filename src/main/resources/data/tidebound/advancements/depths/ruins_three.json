@@ -1,0 +1,37 @@
+{
+  "display": {
+    "icon": {
+      "item": "tidebound:torn_net"
+    },
+    "title": {
+      "translate": "advancements.tidebound.depths.ruins_three.title"
+    },
+    "description": {
+      "translate": "advancements.tidebound.depths.ruins_three.description"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "parent": "tidebound:depths/shrine",
+  "criteria": {
+    "merchant": {
+      "trigger": "tidebound:ruin_found",
+      "conditions": {
+        "kind": "sunken_merchant_ship"
+      }
+    },
+    "station": {
+      "trigger": "tidebound:ruin_found",
+      "conditions": {
+        "kind": "abyssal_research_station"
+      }
+    },
+    "shrine": {
+      "trigger": "tidebound:ruin_found",
+      "conditions": {
+        "kind": "ancient_sunken_shrine"
+      }
+    }
+  }
+}

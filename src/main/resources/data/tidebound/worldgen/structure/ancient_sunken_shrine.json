@@ -1,0 +1,7 @@
+{
+  "type": "tidebound:underwater_ruin",
+  "kind": "ancient_sunken_shrine",
+  "biomes": "#tidebound:has_structure/ancient_sunken_shrine",
+  "step": "surface_structures",
+  "spawn_overrides": {}
+}

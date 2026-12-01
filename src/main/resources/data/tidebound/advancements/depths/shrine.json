@@ -1,0 +1,25 @@
+{
+  "display": {
+    "icon": {
+      "item": "tidebound:pearl"
+    },
+    "title": {
+      "translate": "advancements.tidebound.depths.shrine.title"
+    },
+    "description": {
+      "translate": "advancements.tidebound.depths.shrine.description"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "parent": "tidebound:depths/station",
+  "criteria": {
+    "shrine": {
+      "trigger": "tidebound:ruin_found",
+      "conditions": {
+        "kind": "ancient_sunken_shrine"
+      }
+    }
+  }
+}

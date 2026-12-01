@@ -1,0 +1,25 @@
+{
+  "display": {
+    "icon": {
+      "item": "tidebound:scientific_lure"
+    },
+    "title": {
+      "translate": "advancements.tidebound.depths.station.title"
+    },
+    "description": {
+      "translate": "advancements.tidebound.depths.station.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "parent": "tidebound:depths/shipwreck",
+  "criteria": {
+    "station": {
+      "trigger": "tidebound:ruin_found",
+      "conditions": {
+        "kind": "abyssal_research_station"
+      }
+    }
+  }
+}

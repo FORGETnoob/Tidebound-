@@ -1,0 +1,15 @@
+{
+  "placement": {
+    "type": "minecraft:random_spread",
+    "spacing": 16,
+    "separation": 6,
+    "salt": 552301,
+    "spread_type": "linear"
+  },
+  "structures": [
+    {
+      "structure": "tidebound:sunken_merchant_ship",
+      "weight": 1
+    }
+  ]
+}

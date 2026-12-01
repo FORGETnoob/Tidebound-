@@ -1,0 +1,7 @@
+{
+  "type": "tidebound:underwater_ruin",
+  "kind": "abyssal_research_station",
+  "biomes": "#tidebound:has_structure/abyssal_research_station",
+  "step": "surface_structures",
+  "spawn_overrides": {}
+}

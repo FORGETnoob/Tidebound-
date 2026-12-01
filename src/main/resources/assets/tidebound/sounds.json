@@ -1,0 +1,182 @@
+{
+  "ship_engine_idle": {
+    "category": "neutral",
+    "subtitle": "subtitles.tidebound.ship_engine_idle",
+    "sounds": [
+      {
+        "name": "tidebound:ship/engine_idle",
+        "stream": false,
+        "attenuation_distance": 26,
+        "volume": 0.9
+      }
+    ]
+  },
+  "ship_engine_accelerate": {
+    "category": "neutral",
+    "subtitle": "subtitles.tidebound.ship_engine_accelerate",
+    "sounds": [
+      {
+        "name": "tidebound:ship/engine_load",
+        "stream": false,
+        "attenuation_distance": 30,
+        "volume": 0.95
+      }
+    ]
+  },
+  "ship_water_movement": {
+    "category": "neutral",
+    "subtitle": "subtitles.tidebound.ship_water_movement",
+    "sounds": [
+      {
+        "name": "tidebound:ship/water_move",
+        "stream": false,
+        "attenuation_distance": 32,
+        "volume": 0.9
+      }
+    ]
+  },
+  "ship_splash": {
+    "category": "neutral",
+    "subtitle": "subtitles.tidebound.ship_splash",
+    "sounds": [
+      {
+        "name": "tidebound:ship/splash_1",
+        "stream": false,
+        "attenuation_distance": 24,
+        "weight": 4
+      },
+      {
+        "name": "tidebound:ship/splash_2",
+        "stream": false,
+        "attenuation_distance": 24,
+        "weight": 3
+      },
+      {
+        "name": "tidebound:ship/splash_3",
+        "stream": false,
+        "attenuation_distance": 24,
+        "weight": 2
+      }
+    ]
+  },
+  "ship_impact": {
+    "category": "neutral",
+    "subtitle": "subtitles.tidebound.ship_impact",
+    "sounds": [
+      {
+        "name": "tidebound:ship/impact_1",
+        "stream": false,
+        "attenuation_distance": 32,
+        "weight": 5
+      },
+      {
+        "name": "tidebound:ship/impact_2",
+        "stream": false,
+        "attenuation_distance": 32,
+        "weight": 3
+      },
+      {
+        "name": "tidebound:ship/impact_3",
+        "stream": false,
+        "attenuation_distance": 32,
+        "weight": 2
+      }
+    ]
+  },
+  "ship_engine_stop": {
+    "category": "neutral",
+    "subtitle": "subtitles.tidebound.ship_engine_stop",
+    "sounds": [
+      {
+        "name": "tidebound:ship/engine_stop",
+        "stream": false,
+        "attenuation_distance": 28,
+        "volume": 0.9
+      }
+    ]
+  },
+  "fishing_bite": {
+    "category": "players",
+    "subtitle": "subtitles.tidebound.fishing_bite",
+    "sounds": [
+      {
+        "name": "tidebound:fishing/bite",
+        "stream": false,
+        "attenuation_distance": 16,
+        "volume": 0.85
+      }
+    ]
+  },
+  "fishing_tension": {
+    "category": "players",
+    "subtitle": "subtitles.tidebound.fishing_tension",
+    "sounds": [
+      {
+        "name": "tidebound:fishing/tension",
+        "stream": false,
+        "attenuation_distance": 10,
+        "volume": 0.5
+      }
+    ]
+  },
+  "fishing_catch": {
+    "category": "players",
+    "subtitle": "subtitles.tidebound.fishing_catch",
+    "sounds": [
+      {
+        "name": "tidebound:fishing/catch",
+        "stream": false,
+        "attenuation_distance": 18,
+        "volume": 0.8
+      }
+    ]
+  },
+  "fishing_snap": {
+    "category": "players",
+    "subtitle": "subtitles.tidebound.fishing_snap",
+    "sounds": [
+      {
+        "name": "tidebound:fishing/snap",
+        "stream": false,
+        "attenuation_distance": 16,
+        "volume": 0.7
+      }
+    ]
+  },
+  "fishing_leviathan_bite": {
+    "category": "players",
+    "subtitle": "subtitles.tidebound.fishing_leviathan_bite",
+    "sounds": [
+      {
+        "name": "tidebound:fishing/leviathan_bite",
+        "stream": false,
+        "attenuation_distance": 32,
+        "volume": 1.0
+      }
+    ]
+  },
+  "fishing_leviathan_strain": {
+    "category": "players",
+    "subtitle": "subtitles.tidebound.fishing_leviathan_strain",
+    "sounds": [
+      {
+        "name": "tidebound:fishing/leviathan_strain",
+        "stream": false,
+        "attenuation_distance": 20,
+        "volume": 0.75
+      }
+    ]
+  },
+  "fishing_leviathan_catch": {
+    "category": "players",
+    "subtitle": "subtitles.tidebound.fishing_leviathan_catch",
+    "sounds": [
+      {
+        "name": "tidebound:fishing/leviathan_catch",
+        "stream": false,
+        "attenuation_distance": 48,
+        "volume": 1.0
+      }
+    ]
+  }
+}
